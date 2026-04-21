@@ -1,0 +1,6 @@
+C:\Users\HOGAR\Desktop\Laboratorio 2\Punto De Venta\CapaEntidades\bin\Debug\CapaEntidades.dll
+C:\Users\HOGAR\Desktop\Laboratorio 2\Punto De Venta\CapaEntidades\bin\Debug\CapaEntidades.pdb
+C:\Users\HOGAR\Desktop\Laboratorio 2\Punto De Venta\CapaEntidades\obj\Debug\CapaEntidades.csproj.AssemblyReference.cache
+C:\Users\HOGAR\Desktop\Laboratorio 2\Punto De Venta\CapaEntidades\obj\Debug\CapaEntidades.csproj.CoreCompileInputs.cache
+C:\Users\HOGAR\Desktop\Laboratorio 2\Punto De Venta\CapaEntidades\obj\Debug\CapaEntidades.dll
+C:\Users\HOGAR\Desktop\Laboratorio 2\Punto De Venta\CapaEntidades\obj\Debug\CapaEntidades.pdb
